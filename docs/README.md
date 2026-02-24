@@ -66,6 +66,7 @@
 5. [05-extensions-and-resources.md](05-extensions-and-resources.md) — extensions/skills/prompts/themes 与资源加载
 6. [06-glossary.md](06-glossary.md) — 术语表（概念对齐与快速查阅）
 7. [07-agent-design-tradeoffs-nanobot-vs-pi-mono.md](07-agent-design-tradeoffs-nanobot-vs-pi-mono.md) — 参考：两个真实项目的 Agent 设计取舍对比
+8. [08-prompts-inventory-and-assembly.md](08-prompts-inventory-and-assembly.md) — Prompts 盘点、组装链路与 effective system prompt 示例（对话整理）
 
 ## 约定
 
