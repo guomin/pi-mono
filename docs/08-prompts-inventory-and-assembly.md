@@ -1,5 +1,26 @@
 # Prompts 盘点与组装链路（对话整理 2026-02-24）
 
+## Prompt 消息类型与结构总览
+
+在 pi-mono 体系中，prompt 相关消息分为三类：
+
+### 1. system prompt
+- 作用：设定 LLM 的角色、能力、行为边界和环境约束。
+- 特点：每轮对话动态拼接，包含 memory、skills、环境、事件等，内容随上下文实时变化。
+- 变量名常见：systemPrompt。
+
+### 2. 历史消息（messages/history）
+- 作用：承载对话历史，提供上下文记忆，保证多轮推理连贯。
+- 特点：每轮累积追加，内容原样保留（除自动压缩外），通常为 messages、session.messages 等变量。
+- 结构：user/assistant/tool/toolResult 等消息对象数组。
+
+### 3. 当前消息（user prompt）
+- 作用：本轮用户输入，是 LLM 需要响应的最新指令或问题。
+- 特点：带时间戳、用户名、文本、附件等，仅本轮有效，拼接在历史消息之后。
+- 变量名常见：userMessage、newUserMessage。
+
+三者共同组成 LLM 的完整输入序列，保证对话的上下文、角色和即时性。
+
 这篇文档整理了一次围绕“本项目有哪些 prompt、它们如何被加载与组装、以及最终 effective system prompt 长什么样”的对话结论。
 
 （本页包含附录，用于导出/复现 system prompt。）
