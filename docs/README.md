@@ -67,6 +67,7 @@
 6. [06-glossary.md](06-glossary.md) — 术语表（概念对齐与快速查阅）
 7. [07-agent-design-tradeoffs-nanobot-vs-pi-mono.md](07-agent-design-tradeoffs-nanobot-vs-pi-mono.md) — 参考：两个真实项目的 Agent 设计取舍对比
 8. [08-prompts-inventory-and-assembly.md](08-prompts-inventory-and-assembly.md) — Prompts 盘点、组装链路与 effective system prompt 示例（对话整理）
+9. [09-ai-package-architecture.md](09-ai-package-architecture.md) — `packages/ai` 多 provider 统一 API 架构（适配器模式 + 注册表模式）
 
 ## 约定
 
